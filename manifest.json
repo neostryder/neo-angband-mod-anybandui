@@ -26,6 +26,7 @@
       "ui:messages.replace",
       "display:filter",
       "ui:panel.mount",
+      "ui:region.create",
       "state:map.read",
       "state:interaction.read",
       "state:inventory.read",

@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { FakeNode } from "../menus/test-dom.js";
 import { hasOpener, openMenu } from "../menus/openers.js";
@@ -120,6 +121,25 @@ describe("opening the Neo Angband manager", () => {
       opened[0]!.finish();
       await shown;
       expect(resolved).toBe(true);
+    });
+
+    it("opens the Mods screen with the manifest grants on a first-party host", async () => {
+      const { capabilities } = JSON.parse(readFileSync(new URL("../../manifest.json", import.meta.url), "utf8")).data as { capabilities: string[] };
+      const { panels, opened } = fakePanels();
+      const { screens, taken } = fakeScreens("ok");
+      stops.push(installNeoManager({
+        host: testHost().host,
+        panels: capabilities.includes("ui:panel.mount") && capabilities.includes("ui:region.create") ? panels : undefined,
+        title: undefined,
+        screens: capabilities.includes("screens:manage") ? screens : undefined,
+        log: vi.fn(),
+      }));
+      await flush();
+      expect(taken).toHaveLength(1);
+      const shown = taken[0]!.mods!();
+      opened[0]?.finish();
+      await shown;
+      expect(opened[0]?.spec).toMatchObject({ id: "neo-angband-manager", modal: true, label: "Mods" });
     });
 
     it("resolves a second call with the panel already open when that panel closes", async () => {
