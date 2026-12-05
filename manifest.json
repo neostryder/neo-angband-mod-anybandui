@@ -13,7 +13,7 @@
     "runtime": "in-process",
     "engine": {
       "range": ">=1.23.0-beta.5",
-      "because": "The first Neo Angband release with mod API 2: the engine domain, the presentation seams and the manage namespace this mod calls."
+      "because": "AnybandUI opens its Mods screen through mod API 2.7.0 features that Neo Angband 1.23.0-beta.5 provides, including the live panel grant for first-party mods."
     },
     "dependencies": {
       "required": {

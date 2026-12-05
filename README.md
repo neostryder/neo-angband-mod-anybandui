@@ -81,7 +81,7 @@ sequenceDiagram
 
 ## Installing
 
-AnybandUI is on the recommended list on the in-game Mods screen. Install it there, enable it, then open its options to turn on the features you want. It needs Neo Angband 1.23.0-beta.1 or later.
+AnybandUI is on the recommended list on the in-game Mods screen. Install it there, enable it, then open its options to turn on the features you want. It needs Neo Angband 1.23.0-beta.5 or later, so update the game first if you are on an older build.
 
 ![AnybandUI on the Mods screen](docs/img/anybandui-enable.jpg)
 
