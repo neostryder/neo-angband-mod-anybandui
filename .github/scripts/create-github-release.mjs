@@ -81,7 +81,7 @@ function run() {
       notesPath,
       "--verify-tag",
     ];
-    if (/^0\./u.test(version)) args.push("--prerelease");
+    if (/^0\./u.test(version) || version.includes("-")) args.push("--prerelease");
 
     const result = spawnSync("gh", args, { stdio: "inherit" });
     if (result.error) throw result.error;
