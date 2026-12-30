@@ -12,8 +12,8 @@
     "api": ">=2.0.0 <3.0.0",
     "runtime": "in-process",
     "engine": {
-      "range": ">=1.23.0-beta.5",
-      "because": "AnybandUI opens its Mods screen through mod API 2.7.0 features that Neo Angband 1.23.0-beta.5 provides, including the live panel grant for first-party mods."
+      "range": ">=1.23.0-beta.6",
+      "because": "In Neo Angband 1.23.0-beta.6, a mod that replaces the Mods screen can open its panel from the title screen or the Game menu."
     },
     "dependencies": {
       "required": {

@@ -14,7 +14,7 @@ An entry opens with one or more bracketed tags. `[Visible]` marks a change a pla
 
 ### Changed
 
-- [Visible] [Compatibility] **AnybandUI now needs Neo Angband 1.23.0-beta.5 or later.** An older game will not enable the mod, so update the game first.
+- [Visible] [Compatibility] AnybandUI now requires Neo Angband 1.23.0-beta.6, which lets its Mods panel open from the title and Game menu.
 
 ### Fixed
 
